@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const expenseSchema = new mongoose.Schema(
   {
-    title: {
+    expenseName: {
       type: String,
       required: true,
     },
@@ -10,11 +10,14 @@ const expenseSchema = new mongoose.Schema(
       type: Number,
       required: true,
     },
-    category: {
+    date: {
+      type: Date,
+      required: true,
+    },
+    description: {
       type: String,
       required: true,
     },
-    description: String,
   },
   { timestamps: true }
 );
